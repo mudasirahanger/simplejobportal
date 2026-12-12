@@ -1,0 +1,24 @@
+# Dependencies & builds
+node_modules/
+vendor/
+.next/
+.expo/
+dist/
+build/
+
+# Environment files (never commit)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Local database & uploads
+*.sqlite
+*.sqlite-journal
+backend/storage/app/private/*
+backend/storage/app/public/*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
